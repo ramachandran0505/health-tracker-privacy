@@ -1,107 +1,131 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Health Tracker</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Health Tracker</title>
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      color: #16231D;
-      background-color: #F4F7F5;
-      padding: 24px;
-      margin: 0;
+    :root {
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #16241d;
+      --muted: #52635a;
+      --accent: #1f9d6b;
+      --border: #dbe5df;
     }
-    .container {
-      max-width: 800px;
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
       margin: 0 auto;
-      background: #FFFFFF;
-      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
       border-radius: 16px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      padding: 32px 28px;
     }
     h1 {
-      color: #1F9D6B;
-      font-size: 28px;
       margin-top: 0;
+      color: var(--accent);
+      font-size: 1.9rem;
     }
     h2 {
-      color: #16231D;
-      font-size: 20px;
-      margin-top: 24px;
-      border-bottom: 1px solid #E1E8E4;
-      padding-bottom: 8px;
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
     }
-    p, li {
-      font-size: 15px;
-      color: #2F3E36;
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 24px;
     }
-    ul {
-      padding-left: 20px;
-    }
-    .disclaimer {
-      background: #FFF8E1;
-      border-left: 4px solid #FFA000;
-      padding: 12px 16px;
-      margin: 20px 0;
-      border-radius: 4px;
-    }
-    .footer {
-      margin-top: 32px;
-      font-size: 13px;
-      color: #6B7A72;
-    }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
   </style>
 </head>
 <body>
-  <div class="container">
+  <main>
     <h1>Privacy Policy for Health Tracker</h1>
-    <p><strong>Effective Date:</strong> November 13, 2026</p>
-    <p><strong>Last Updated:</strong> November 13, 2026</p>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 9, 2026<br />
+      <strong>App Package:</strong> com.ram.healthtracker<br />
+      <strong>Developer:</strong> Ramachandran (ram_ofl)
+    </p>
 
-    <div class="disclaimer">
-      <strong>Medical Disclaimer:</strong> Health Tracker is designed strictly for general health, wellness, and self-tracking purposes. It is <strong>not</strong> a medical device, and the information presented (including BMI estimates, fasting timers, and exercise logs) is not intended to diagnose, treat, cure, or prevent any medical condition or provide medical advice. Always consult a qualified healthcare professional before making health-related decisions.
-    </div>
+    <p>
+      <strong>Health Tracker</strong> ("the App") is an offline-first personal health and wellness tracking application.
+      Your privacy is our top priority. This Privacy Policy explains how the App handles your information.
+    </p>
 
-    <h2>1. Data Collection and Storage</h2>
-    <p>Health Tracker is built with your privacy as a foundational principle:</p>
+    <h2>1. Information We Collect and How It Is Stored</h2>
+    <p>
+      Health Tracker does <strong>not</strong> require an account, does <strong>not</strong> collect personal identifiers on remote servers,
+      and does <strong>not</strong> transmit your health data over the internet.
+    </p>
+    <p>All data you enter in the App is stored <strong>locally on your device</strong>, including:</p>
     <ul>
-      <li><strong>All data stays on your device:</strong> All health metrics you log (water intake, sleep hours, exercise duration, body weight, mood, fasting timer progress, and height) are stored locally in your device's isolated storage (AsyncStorage).</li>
-      <li><strong>Zero data collection:</strong> We do not operate user accounts, cloud databases, analytics servers, or tracking pixels. We do not collect, read, or process your personal information.</li>
-      <li><strong>Zero data sharing:</strong> Because no data leaves your device, none of your personal or health information is ever transmitted, shared, sold, or disclosed to third parties or service providers.</li>
+      <li>Daily wellness logs (water intake, sleep hours, steps, exercise minutes, weight, mood, and daily notes)</li>
+      <li>Habits, morning/night routines, gratitude journal entries, and quit-habit progress</li>
+      <li>Health records you choose to log (meals/calories, medications, blood pressure, menstrual cycle dates, doctor visits, body pain logs, and healthy spending)</li>
+      <li>Emergency Medical Card details (blood type, allergies, emergency contact, and medical notes)</li>
+      <li>Meal and progress photos stored only as local file URIs on your device</li>
+      <li>App preferences (language, text size, theme, and optional 4-digit passcode lock)</li>
     </ul>
 
-    <h2>2. App Permissions</h2>
-    <p>Health Tracker requests only the bare minimum system access required for core offline utilities:</p>
-    <ul>
-      <li><strong>Vibration (android.permission.VIBRATION):</strong> Used exclusively to provide haptic feedback when the exercise timer countdown finishes. No personal data is accessed or stored.</li>
-      <li><strong>No location, camera, microphone, or storage permissions</strong> are requested or used.</li>
-    </ul>
+    <h2>2. Data Sharing and Third Parties</h2>
+    <p>
+      We do <strong>not</strong> sell, rent, trade, or share your personal or health data with any third parties.
+      The App does not include third-party advertising SDKs or cloud analytics trackers.
+    </p>
+    <p>
+      Data is only shared outside the App when <strong>you explicitly choose</strong> to export or share a report
+      (such as a PDF Health Report, JSON/CSV backup, or Buddy Mode progress summary) using your device's native share sheet.
+    </p>
 
-    <h2>3. Advertisements and Analytics</h2>
-    <p>Health Tracker does not contain third-party advertising SDKs, behavioral tracking, or telemetry analytics.</p>
+    <h2>3. Device Permissions</h2>
+    <ul>
+      <li><strong>Camera &amp; Photo Library:</strong> Used only when you choose to take or select a meal photo or progress photo. Photos remain strictly on your device.</li>
+      <li><strong>Vibration:</strong> Used for optional haptic feedback and timer alerts.</li>
+      <li><strong>Local Storage:</strong> Used to persist your wellness logs and save exported PDF, JSON, or CSV files locally.</li>
+    </ul>
 
     <h2>4. Data Retention and Deletion</h2>
-    <p>Because your data is stored exclusively on your device, you maintain 100% control over your data at all times:</p>
-    <ul>
-      <li>You can delete all your logged data instantly at any time from within the app by navigating to the <strong>Goals</strong> tab and tapping <strong>"Clear all data"</strong>.</li>
-      <li>Uninstalling the app from your device will permanently erase all stored application data.</li>
-    </ul>
+    <p>
+      Because all data is stored locally on your device, you have complete control over it at all times.
+      You can delete individual entries, clear all saved data at any time using the <strong>Clear All Data</strong> option in the Goals/Settings tab,
+      or remove all App data by uninstalling the App.
+    </p>
 
-    <h2>5. Children's Privacy</h2>
-    <p>Health Tracker is intended for general audiences and individuals aged 18 and older. We do not knowingly collect personal information from children.</p>
+    <h2>5. Health &amp; Medical Disclaimer</h2>
+    <p>
+      Health Tracker is intended for general wellness and informational tracking only. It is not a medical device and does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
+    </p>
 
-    <h2>6. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be posted at this URL with an updated effective date.</p>
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Health Tracker is not directed to children under the age of 13, and we do not knowingly collect personal information from children.
+    </p>
 
-    <h2>7. Contact Us</h2>
-    <p>If you have questions, feedback, or concerns regarding this Privacy Policy, please contact us at:</p>
-    <p><strong>Email:</strong> <a href="mailto:ramachandranboominathan@gmail.com">ramachandranboominathan@gmail.com</a></p>
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.
+    </p>
 
-    <div class="footer">
-      &copy; 2026 Health Tracker. All rights reserved.
-    </div>
-  </div>
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions or concerns about this Privacy Policy or your data, please contact us at:<br />
+      <strong>Email:</strong> <a href="mailto:your-email@example.com">your-email@example.com</a>
+    </p>
+  </main>
 </body>
 </html>
